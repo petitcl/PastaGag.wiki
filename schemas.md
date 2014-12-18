@@ -1,8 +1,6 @@
-##Schemas##
-
 Here is a list of all the schemas used in the PastaGag application:
 
-**User schema**
+## User schema ##
 Represents an user.
 * **id** (String)
 * **email** (String)
@@ -14,7 +12,7 @@ Represents an user.
 * **updated_at** (Date): last edition date
 * **language** (String): locale string (for now only en_US or fr_FR)
 
-**Post schema**
+## Post schema ##
 Represents a content
 * **id** (String)
 * **title** (String)
@@ -25,7 +23,7 @@ Represents a content
 * **score** (Int): the score (upvotes + downvotes) of this post
 * **status** (String): the status of this post : can be "ok" or "deleted"
 
-**Vote schema**
+## Vote schema ##
 Represents a vote for a content
 * **id** (String)
 * **content_id** (String): the id of the voted content (can be a post or a comment)
@@ -36,7 +34,7 @@ Represents a vote for a content
 * **amount** (Int): amount of vote (-1 if neg and +1 if pos)
 
 
-**Comment schema**
+## Comment schema ##
 Represents a comment
 * **id** (String)
 * **user_id** (String): the id of the user that made this comment
