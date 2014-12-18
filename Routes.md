@@ -1,4 +1,3 @@
-#Routes#
 
 Here is a list of all the HTTP routes of the PastaGag application:
 
