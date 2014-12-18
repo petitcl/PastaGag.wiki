@@ -4,6 +4,10 @@ Here is a list of all the HTTP routes of the PastaGag application:
 
 |  Method  | Route | Description  | Request | Response
 |---|---|---|---|---|
+|  GET   | /account/ | show current logged user | null | datas of the current logged user   |
+|  PUT   | /account/ | update current logged user | the user fields that should be updated | datas of the current logged user   |
+|  DEL   | /account/ | delete current logged user | null | null   |
+|---|---|---|---|---|
 |  GET   | /users/ | list all users | search params | list of users  |
 |  GET   | /users/:user_id | show user with id :user_id  | null | datas of the user with id :user_id  |
 |  PUT   | /users/:user_id | update user with id :user_id  | the user fields that should be updated | datas of the user with id :user_id  |
