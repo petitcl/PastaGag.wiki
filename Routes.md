@@ -36,6 +36,7 @@ Here is a list of all the HTTP routes of the PastaGag application:
 | GET  | /posts/:post_id/comments  | list comments for post :post_id | search params | list of the comments for post :post_id  |
 | GET  | /posts/:post_id/comments/:comment_id  | show comment :comment_id for post :post_id | null | comment :comment_id for post :post_id  |
 | POST  | /posts/:post_id/comments/  | add a comment for the post :post_id  | datas of the comment to be created | datas of the comment created  |
+| POST  | /posts/:post_id/comments/:comment_id/reply  | reply to the comment :comment_id for the post :post_id  | datas of the comment to be created | datas of the comment created  |
 | PUT  | /posts/:post_id/comments/:comment_id  | update the comment :comment_id for the post :post_id | datas of the comment to be updated  | datas of the comment updated  |
 | DEL  | /posts/:post_id/comments/:comment_id  | delete the comment :comment_id  | null | null  |
 
