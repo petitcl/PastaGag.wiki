@@ -21,15 +21,15 @@ Represents a content
 * **created_at** (Date): the date at which this post was created
 * **updated_at** (Date): last edition date
 * **votes** (Object): {
-  * ups (String[]): the list of user ids that upvoted this post
-  * downs (String[]): the list of user ids that downvoted this post
+  * **ups** (String[]): the list of user ids that upvoted this post
+  * **downs** (String[]): the list of user ids that downvoted this post
 }
 * **comments** (Object[]): {
    * **user_id** (String): the id of the user that made this comment
    * **message** (String)
    * **votes** (Object): {
-     * ups (String[]): the list of user ids that upvoted this post
-     * downs (String[]): the list of user ids that downvoted this post }
+     * **ups** (String[]): the list of user ids that upvoted this post
+     * **downs** (String[]): the list of user ids that downvoted this post }
    * **created_at** (Date): the date at which the user made this comment
    * **updated_at** (Date): last edition date }
 * **status** (String): the status of this post : can be "ok" or "deleted"
