@@ -5,8 +5,16 @@ Here is a list of all the HTTP routes of the PastaGag application:
 |  Method  | Route | Description  | Request | Response
 |---|---|---|---|---|
 |  GET   | /users/ | list all users | search params | list of users  |
-|  GET   | /users/:userId | show user with id :userId  | null | datas of the user with id :userId  |
-|  PUT   | /users/:userId | update user with id :userId  | the user fields that should be updated | datas of the user with id :userId  |
+|  GET   | /users/:user_id | show user with id :user_id  | null | datas of the user with id :user_id  |
+|  PUT   | /users/:user_id | update user with id :user_id  | the user fields that should be updated | datas of the user with id :user_id  |
+|  DEL | /users/:user_id   | delete the user with id :user_id | null  | null  |
+|---|---|---|---|---|
 |  GET | /posts/  | list all posts  | search params  | list of posts  |
 | POST  | /posts/  | create a post  | datas of post to be created | datas of the post created  |
-
+| GET  | /posts/:post_id  | show a post  | null | datas of the post with id :post_id |
+| PUT  | /posts/:post_id  | update a post  | the post fields that should be updated | datas of the post with id :post_id  |
+|  DEL | /posts/:post_id   | delete the post with id :post_id | null  | null  |
+|---|---|---|---|---|
+| POST  | /posts/  | create a post  | datas of post to be created | datas of the post created  |
+| POST  | /posts/  | create a post  | datas of post to be created | datas of the post created  |
+| POST  | /posts/  | create a post  | datas of post to be created | datas of the post created  |
