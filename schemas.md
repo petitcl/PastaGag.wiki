@@ -29,7 +29,20 @@ Represents a content
 Represents a vote for a content
 * id (String)
 * content_id (String): the id of the voted content (can be a post or a comment)
+* content_type (String): the type of content (can be "comment" or "post")
 * user_id (String): the id of the user that made this vote
 * created_at (Date): the date at which the user made this vote
 * updated_at (Date): last edition date
 * amount (Int): amount of vote (-1 if neg and +1 if pos)
+
+
+**Comment schema**
+Represents a comment
+* id (String)
+* user_id (String): the id of the user that made this comment
+* reply_to (String): the id of the content this comment replies to (can be a comment or a post)
+* reply_to_content_type (String): the type of content this comment replies to (can be "comment" or "post")
+* message (String)
+* score (Int): the score (upvotes + downvotes) of this comment
+* created_at (Date): the date at which the user made this comment
+* updated_at (Date): last edition date
