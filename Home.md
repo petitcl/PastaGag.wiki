@@ -4,7 +4,7 @@ PastaGag is a simple imageboard like reddit or 9gag made in node.js.
 
 **Summary**
 
-* [Installation](test.com) (soon)
+* [Installation](Installation)
 * [Technos](test.com) (soon)
 * [Views](test.com) (soon)
 * [Schemas](schemas)
