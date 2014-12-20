@@ -20,3 +20,7 @@ Then if you want to start it, just run:
 In order to run the unit tests, run:
 
 **npm test**
+
+## Configration ##
+
+If you want to change some configuration settings like the database port/name, you have to look at the file **config/development.json**.
