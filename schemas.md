@@ -16,6 +16,7 @@ Represents an user.
 Represents a content
 * **id** (String)
 * **title** (String)
+* **content** (String) : the actual content of the post (an url to an image or a video)
 * **content_type** (String) : "image" or "video"
 * **author_id** (String): the id of the User that created this post
 * **created_at** (Date): the date at which this post was created
