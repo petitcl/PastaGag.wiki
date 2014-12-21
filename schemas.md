@@ -22,6 +22,11 @@ Represents a content
 * **created_at** (Date): the date at which this post was created
 * **updated_at** (Date): last edition date
 * **votes** (Object): {
+  * **score** (Object): {
+    * **up** (Number): the number of users that upvoted this post
+    * **down** (Number): the number of users that downvoted this post
+    * **total** (Number): the sum of downvotes + upvotes
+  }
   * **ups** (String[]): the list of user ids that upvoted this post
   * **downs** (String[]): the list of user ids that downvoted this post
 }
@@ -29,6 +34,11 @@ Represents a content
    * **user_id** (String): the id of the user that made this comment
    * **message** (String)
    * **votes** (Object): {
+     * **score** (Object): {
+         * **up** (Number): the number of users that upvoted this post
+         * **down** (Number): the number of users that downvoted this post
+         * **total** (Number): the sum of downvotes + upvotes
+       }
      * **ups** (String[]): the list of user ids that upvoted this post
      * **downs** (String[]): the list of user ids that downvoted this post }
    * **created_at** (Date): the date at which the user made this comment
