@@ -19,7 +19,7 @@ Then if you want to start it, just run:
 
 In order to run the unit tests, open another terminal, go in the pastagag folder and then type:
 
-**cd third-party/fake/fake**
+**cd third-party/fake/fake/**
 
 **npm start**
 
