@@ -31,7 +31,7 @@ Represents a content
   * **ups** (String[]): the list of user ids that upvoted this post
   * **downs** (String[]): the list of user ids that downvoted this post
 }
-* **comments** (Object[]): {
+* **comments** (Comment[]): {
    * **user_id** (String): the id of the user that made this comment
    * **message** (String)
    * **votes** (Object): {
@@ -43,6 +43,7 @@ Represents a content
      * **hotness** (Float): the hotness of this post (used to sort in "hot" mode)
      * **ups** (String[]): the list of user ids that upvoted this post
      * **downs** (String[]): the list of user ids that downvoted this post }
+   * **replies** (Comment[]): the comments that replied to this comment
    * **created_at** (Date): the date at which the user made this comment
    * **updated_at** (Date): last edition date }
 * **status** (String): the status of this post : can be "ok" or "deleted"
