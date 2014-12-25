@@ -27,6 +27,7 @@ Represents a content
     * **down** (Number): the number of users that downvoted this post
     * **total** (Number): the sum of downvotes + upvotes
   }
+  * **hotness** (Float): the hotness of this post (used to sort in "hot" mode)
   * **ups** (String[]): the list of user ids that upvoted this post
   * **downs** (String[]): the list of user ids that downvoted this post
 }
@@ -39,6 +40,7 @@ Represents a content
          * **down** (Number): the number of users that downvoted this post
          * **total** (Number): the sum of downvotes + upvotes
        }
+     * **hotness** (Float): the hotness of this post (used to sort in "hot" mode)
      * **ups** (String[]): the list of user ids that upvoted this post
      * **downs** (String[]): the list of user ids that downvoted this post }
    * **created_at** (Date): the date at which the user made this comment
