@@ -57,6 +57,19 @@ Note that if for example you request a list of users, the data field will contai
 |  PUT   | /users/:user_id | update user with id :user_id  | the user fields that should be updated | datas of the user with id :user_id  | no|
 |  DEL | /users/:user_id   | delete the user with id :user_id | null  | null  | no|
 
+
+When you query for a list of posts, you have to do a GET request on on of the /posts/* route. Currently, these routes support only one parameter: the **page** parameter. Every page is 20 posts.
+
+Example:
+
+GET on /posts/ will return posts from 0 to 20
+
+GET on /posts/?page=2 will return posts from 20 to 40
+
+GET on /posts/?page=3 will return posts from 40 to 60
+
+//etc
+
 ## Posts ##
 
 |  Method  | Route | Description  | Request | Response | Implemented
