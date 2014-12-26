@@ -1,6 +1,46 @@
 
 Here is a list of all the HTTP routes of the PastaGag application:
 
+Every response you will get from the server will have the folowing structure:
+
+```json
+{
+  "metadata": {
+    "success": true, //or false if there is an error
+    "error": null, //or a string if there is an error
+    "statusCode": 200 //the HTTP status code of your request
+  },
+  "data": {
+     //here are the actual data you requested
+  }
+}
+```
+
+Note that if for example you request a list of users, the data field will contain a "users" field containing the actual array of users. So the resulting response object will probably look like this:
+
+```json
+{
+  "metadata": {
+    "success": true,
+    "error": null,
+    "statusCode": 200
+  },
+  "data": {
+     "users": [
+       {
+          "_id": "456fe4645d645f4df6a454",
+          "title": "he buys two spare droids, what happends next is incredible!",
+       },
+       {
+          "_id": "456fe4645d645d54f6a123",
+          "title": "Watch this adorable little puppy die in fire",
+       },
+      //...
+     ]
+  }
+}
+```
+
 ## Account ##
 |  Method  | Route | Description  | Request | Response | Implemented
 |---|---|---|---|---|---|
