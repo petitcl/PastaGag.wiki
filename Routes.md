@@ -21,20 +21,20 @@ Here is a list of all the HTTP routes of the PastaGag application:
 
 |  Method  | Route | Description  | Request | Response | Implemented
 |---|---|---|---|---|---|
-|  GET | /posts/  | list all posts sorted by hotness | search params  | list of posts  | no|
-|  GET | /posts/hot  | list all posts sorted by hotness  | search params  | list of posts  | no|
-|  GET | /posts/new  | list all posts sorted by date (most recent first)  | search params  | list of posts  | no|
-|  GET | /posts/best  | list all posts sorted by votes (for all time)  | search params  | list of posts  | no|
-|  GET | /posts/best/ever  | list all posts sorted by votes (for all time) | search params  | list of posts  | no|
-|  GET | /posts/best/month  | list all posts sorted by votes (for current month) | search params  | list of posts  | no|
-|  GET | /posts/best/week  | list all posts  sorted by votes (for current week)| search params  | list of posts  | no|
-|  GET | /posts/best/day  | list all posts sorted by votes (for current day) | search params  | list of posts  | no|
-| POST  | /posts/  | create a post  | datas of post to be created | datas of the post created  | no|
-| GET  | /posts/:post_id  | show a post  | null | datas of the post with id :post_id | no|
+|  GET | /posts/  | list all posts sorted by hotness | search params  | list of posts  | yes|
+|  GET | /posts/hot  | list all posts sorted by hotness  | search params  | list of posts  | yes|
+|  GET | /posts/new  | list all posts sorted by date (most recent first)  | search params  | list of posts  | yes|
+|  GET | /posts/best  | list all posts sorted by votes (for all time)  | search params  | list of posts  | yes|
+|  GET | /posts/best/ever  | list all posts sorted by votes (for all time) | search params  | list of posts  | yes|
+|  GET | /posts/best/month  | list all posts sorted by votes (for current month) | search params  | list of posts  | yes|
+|  GET | /posts/best/week  | list all posts  sorted by votes (for current week)| search params  | list of posts  | yes|
+|  GET | /posts/best/day  | list all posts sorted by votes (for current day) | search params  | list of posts  | yes|
+| POST  | /posts/  | create a post  | datas of post to be created | datas of the post created  | yes|
+| GET  | /posts/:post_id  | show a post  | null | datas of the post with id :post_id | yes|
 | PUT  | /posts/:post_id  | update a post  | the post fields that should be updated | datas of the post with id :post_id  | no|
 |  DEL | /posts/:post_id   | delete the post with id :post_id | null  | null  | no|
-| POST  | /posts/:post_id/votes/up  | upvote the post with id :post_id  | null | null  | no|
-| POST  | /posts/:post_id/votes/down  | downvote the post with id :post_id  | null | null  | no|
+| POST  | /posts/:post_id/votes/up  | upvote the post with id :post_id  | null | null  | yes|
+| POST  | /posts/:post_id/votes/down  | downvote the post with id :post_id  | null | null  | yes|
 
 ## Comments ##
 
