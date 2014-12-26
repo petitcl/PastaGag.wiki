@@ -45,6 +45,9 @@ Note that if for example you request a list of users, the data field will contai
 |  Method  | Route | Description  | Request | Response | Implemented
 |---|---|---|---|---|---|
 |  GET   | /account/ | show current logged user | null | datas of the current logged user   | no |
+|  POST   | /signup/ | signup and login | datas of the user to be created |null | no |
+|  POST   | /login/ | login | username and password | null | no |
+|  POST   | /logout/ | logout | null | null | no |
 |  PUT   | /account/ | update current logged user | the user fields that should be updated | datas of the current logged user   | no |
 |  DEL   | /account/ | delete current logged user | null | null   | no|
 
