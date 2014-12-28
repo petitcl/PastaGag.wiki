@@ -1,5 +1,4 @@
 * Login/signup/logout routes
-* Comment routes
+* Comment routes (del)
 * edit account routes
-* store author name in post document
 * sort comments
