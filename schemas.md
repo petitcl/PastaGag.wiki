@@ -2,7 +2,7 @@ Here is a list of all the schemas used in the PastaGag application:
 
 ## User schema ##
 Represents an user.
-* **id** (String)
+* **_id** (String)
 * **email** (String)
 * **username** (String)
 * **password** (String)
@@ -14,10 +14,14 @@ Represents an user.
 
 ## Post schema ##
 Represents a content
-* **id** (String)
+* **_id** (String)
 * **title** (String)
 * **content** (String) : the actual content of the post (an url to an image or a video)
 * **content_type** (String) : "image" or "video"
+* **author** (Object): {
+  * **_id** (String): the id of the User that created this post
+  * **username** (String): the username of the User that created this post
+}
 * **author_id** (String): the id of the User that created this post
 * **created_at** (Date): the date at which this post was created
 * **updated_at** (Date): last edition date
@@ -32,7 +36,10 @@ Represents a content
   * **downs** (String[]): the list of user ids that downvoted this post
 }
 * **comments** (Comment[]): {
-   * **user_id** (String): the id of the user that made this comment
+   * **author** (Object): {
+     * **_id** (String): the id of the user that made this comment
+     * **username** (String): the username of the user that made this comment
+   }
    * **message** (String)
    * **votes** (Object): {
      * **score** (Object): {
