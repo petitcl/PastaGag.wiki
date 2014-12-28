@@ -98,8 +98,8 @@ GET on /posts/?page=3 will return posts from 40 to 60
 |---|---|---|---|---|---|
 | GET  | /posts/:post_id/comments  | list comments for post :post_id | search params | list of the comments for post :post_id  | no|
 | GET  | /posts/:post_id/comments/:comment_id  | show comment :comment_id for post :post_id | null | comment :comment_id for post :post_id  | no|
-| POST  | /posts/:post_id/comments/  | add a comment for the post :post_id  | datas of the comment to be created | datas of the comment created  | no|
-| POST  | /posts/:post_id/comments/:comment_id/reply  | reply to the comment :comment_id for the post :post_id  | datas of the comment to be created | datas of the comment created  | no|
+| POST  | /posts/:post_id/comments/  | add a comment for the post :post_id  | datas of the comment to be created | datas of the comment created  | yes |
+| POST  | /posts/:post_id/comments/:comment_id/reply  | reply to the comment :comment_id for the post :post_id  | datas of the comment to be created | datas of the comment created  | yes |
 | PUT  | /posts/:post_id/comments/:comment_id  | update the comment :comment_id for the post :post_id | datas of the comment to be updated  | datas of the comment updated  | no|
 | DEL  | /posts/:post_id/comments/:comment_id  | delete the comment :comment_id  | null | null  | no|
 
