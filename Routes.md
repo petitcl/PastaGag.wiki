@@ -44,10 +44,10 @@ Note that if for example you request a list of users, the data field will contai
 ## Account ##
 |  Method  | Route | Description  | Request | Response | Implemented
 |---|---|---|---|---|---|
-|  GET   | /account/ | show current logged user | null | datas of the current logged user   | no |
 |  POST   | /signup/ | signup and login | datas of the user to be created |null | no |
 |  POST   | /login/ | login | username and password | null | no |
 |  POST   | /logout/ | logout | null | null | no |
+|  GET   | /account/ | show current logged user | null | datas of the current logged user   | no |
 |  PUT   | /account/ | update current logged user | the user fields that should be updated | datas of the current logged user   | no |
 |  DEL   | /account/ | delete current logged user | null | null   | no|
 
@@ -55,7 +55,7 @@ Note that if for example you request a list of users, the data field will contai
 
 |  Method  | Route | Description  | Request | Response | Implemented
 |---|---|---|---|---|---|
-|  GET   | /users/ | list all users | search params | list of users  | no|
+|  GET   | /users/ | list all users | search params | list of users  | yes|
 |  GET   | /users/:user_id | show user with id :user_id  | null | datas of the user with id :user_id  | no|
 |  PUT   | /users/:user_id | update user with id :user_id  | the user fields that should be updated | datas of the user with id :user_id  | no|
 |  DEL | /users/:user_id   | delete the user with id :user_id | null  | null  | no|
