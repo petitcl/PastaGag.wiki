@@ -102,4 +102,5 @@ GET on /posts/?page=3 will return posts from 40 to 60
 | POST  | /posts/:post_id/comments/:comment_id/reply  | reply to the comment :comment_id for the post :post_id  | datas of the comment to be created | datas of the comment created  | yes |
 | PUT  | /posts/:post_id/comments/:comment_id  | update the comment :comment_id for the post :post_id | datas of the comment to be updated  | datas of the comment updated  | no|
 | DEL  | /posts/:post_id/comments/:comment_id  | delete the comment :comment_id  | null | null  | no|
-
+| POST  | /posts/:post_id/comments/:comment_id/votes/up  | upvote the comment :comment_id for the post :post_id  | null | null | no | 
+| POST  | /posts/:post_id/comments/:comment_id/votes/down  | downvote the comment :comment_id for the post :post_id  | null | null | no | 
