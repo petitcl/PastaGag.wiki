@@ -22,7 +22,6 @@ Represents a content
   * **_id** (String): the id of the User that created this post
   * **username** (String): the username of the User that created this post
 }
-* **author_id** (String): the id of the User that created this post
 * **created_at** (Date): the date at which this post was created
 * **updated_at** (Date): last edition date
 * **votes** (Object): {
